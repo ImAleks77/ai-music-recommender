@@ -10,11 +10,6 @@ The application combines machine learning, similarity analysis, and music featur
 
 <img width="974" height="502" alt="image" src="https://github.com/user-attachments/assets/1ee35f92-ae85-4979-95c1-81f784ed2681" />
 
-**PCA Music Space Map (AI Taste Visualization)**
-
-<img width="974" height="820" alt="image" src="https://github.com/user-attachments/assets/2a1fa339-a89f-4b0a-85f2-77dfd08d89a8" />
-
-
 ## About the Project
 
 AI Music Recommender is a desktop application designed to explore how machine learning can be applied to personalized music recommendation.
